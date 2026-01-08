@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+@import "tailwindcss";
+
+body {
+  font-family: 'Futura PT', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: white;
+}
+
+.hw-txt{
+  color: rgb(216, 227, 236);
+}
+
+.dFlex{
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  gap:30px;
+}
+
+.sectionCss{
+  padding: 3rem 10rem ;
+  background-color: white;
+}
+.CardsSection{
+  display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:1rem;
+}
+
+.Sectionheader{
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  font-weight: 600;
+  font-size: 1.8rem;
+  margin: 2rem 0rem;
+}
+
+.Sectionheader p {
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  font-size: 1rem;
+} 
+@media screen and (max-width: 700px) {
+  .sectionCss{
+  padding: 12px 1rem ;
+}
+
+.Sectionheader{
+  font-size: 20px;
+  margin: 1rem 0rem;
+}
+
+.Sectionheader p {
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  font-size: 12px;
+} 
+
+}
+
+
+.cardCss {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.50);
+  background-color: rgb(255, 255, 255);
+  position: relative;
+  border-radius: .6rem;
+}
+
+.cardCss:hover .addIcon {
+  display: block;
+}
+.addIcon{
+  position: absolute;
+  top: -0.8rem ;
+  right: -10px;
+  padding: 0.5rem;
+  font-size: 1.2rem;
+  color: white;
+  border-radius: 100%;
+  background-color: #b81e1e;
+  display: none;
+  cursor: pointer;
+
+}
+.productImg img{
+  border-radius: 1rem 1rem 0rem 0rem;
+}
+.productDetails{
+  padding: 1rem;
+}
+
+.productTitle h1{
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.productTitle h6{
+  font-size: 0.9rem;
+  color: rgb(160, 155, 155);
+}
+
+.productRank{
+  display: flex;
+}
+
+.productPrice{
+  display: flex;
+  align-items:end;
+}
+.productPrice h1 {
+  font-size: 1.3rem;
+  font-weight:900;
+  color: #b81e1e;
+}
+.productPrice p{
+  margin: 0rem 1rem;
+  color: rgb(160, 155, 155);
+  text-decoration: line-through;
+}
+
+@keyframes zoomInOut {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+    100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.zoom-in-out {
+  animation: zoomInOut 1s ease-in-out infinite;
+}
