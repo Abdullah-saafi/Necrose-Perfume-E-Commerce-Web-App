@@ -12,7 +12,7 @@ const TesterSection = () => {
       <div className="main flex flex-col-reverse md:flex-row  md:rounded-4xl overflow-hidden ">
         <div className="img md:w-[70%] relative  overflow-hidden ">
           <img src="/imgs/testerimg.jpg" alt="" className=" object-cover" />
-          <div class="absolute inset-0 pointer-events-none bg-linear-to-r  from-black via-transparent to-black"></div>
+          <div className="absolute inset-0 pointer-events-none bg-linear-to-r  from-black via-transparent to-black"></div>
         </div>
         <div className="text md:w-[30%] bg-black text-white flex flex-col items-center   justify-items-start gap-5 p-6">
           <h1 className="text-4xl md:text-7xl font-extrabold  ">

@@ -6,6 +6,7 @@ const BrandShowSection = () => {
         autoPlay
         muted
         loop
+        playsInline
         className="absolute inset-0 w-full h-full object-cover  blur-sm"
       />
 
